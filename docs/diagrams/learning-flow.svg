@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 700" width="640" height="700" role="img" aria-labelledby="title description">
+  <title id="title">문제로의 학습 흐름</title>
+  <desc id="description">PDF나 이미지를 업로드해 텍스트를 추출하고, 유형과 난이도, 문항 수를 선택해 문제를 생성한 뒤 풀이와 해설을 확인합니다. 추출 기록으로 새 문제를 만들고 문제 기록으로 같은 문제를 다시 풉니다.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="3.4" markerHeight="3.4" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#475569"/>
+    </marker>
+    <marker id="return" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="3.4" markerHeight="3.4" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#6b21a8"/>
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="638" height="698" rx="20" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+  <g fill="none" stroke-width="3" marker-end="url(#arrow)" stroke="#475569">
+    <path d="M192 147v33"/>
+    <path d="M192 259v33"/>
+    <path d="M192 391v33"/>
+    <path d="M192 503v72"/>
+    <path d="M354 220h64"/>
+    <path d="M354 464h64"/>
+  </g>
+  <g fill="none" stroke="#6b21a8" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#return)">
+    <path d="M518 259v94H356"/>
+    <path d="M518 503v111H356"/>
+  </g>
+
+  <g stroke-width="2">
+    <g fill="#dbeafe" stroke="#2563eb">
+      <rect x="32" y="70" width="320" height="76" rx="14"/>
+      <rect x="32" y="182" width="320" height="76" rx="14"/>
+    </g>
+    <g fill="#dcfce7" stroke="#15803d">
+      <rect x="32" y="294" width="320" height="96" rx="14"/>
+      <rect x="32" y="426" width="320" height="76" rx="14"/>
+      <rect x="32" y="577" width="320" height="76" rx="14"/>
+    </g>
+    <g fill="#f3e8ff" stroke="#7e22ce">
+      <rect x="420" y="182" width="196" height="76" rx="14"/>
+      <rect x="420" y="426" width="196" height="76" rx="14"/>
+    </g>
+  </g>
+
+  <g font-family="system-ui, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" text-anchor="middle">
+    <g fill="#334155" font-weight="700" font-size="22">
+      <text x="192" y="49">학습 단계</text>
+      <text x="518" y="49">기록으로 복습</text>
+    </g>
+    <g fill="#0f172a" font-weight="700" font-size="28">
+      <text x="192" y="118">PDF 또는 이미지 업로드</text>
+      <text x="192" y="230">텍스트 추출</text>
+      <text x="192" y="335">문제 설정</text>
+      <text x="192" y="474">문제 생성</text>
+      <text x="192" y="625">풀이와 해설</text>
+      <text x="518" y="230">추출 기록</text>
+      <text x="518" y="474">문제 기록</text>
+    </g>
+    <text x="192" y="368" fill="#14532d" font-size="21">유형, 난이도, 문항 수 선택</text>
+    <g fill="#581c87" font-weight="700" font-size="21">
+      <text x="518" y="303"><tspan x="518">새 문제</tspan><tspan x="518" dy="26">만들기</tspan></text>
+      <text x="518" y="551"><tspan x="518">같은 문제</tspan><tspan x="518" dy="26">다시 풀기</tspan></text>
+    </g>
+  </g>
+</svg>

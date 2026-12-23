@@ -14,13 +14,13 @@ Android 8.0 이상, Target SDK 36, 앱 버전 1.0.5
 
 | 문제 유형 선택 | 객관식 풀이 | 정답과 해설 확인 |
 | :---: | :---: | :---: |
-| ![PDF를 올리고 객관식을 선택한 화면](https://joon0447.github.io/android-moonjero/docs/screenshots/options.png) | ![자료구조 문제에서 큐를 선택한 화면](https://joon0447.github.io/android-moonjero/docs/screenshots/question.png) | ![정답과 선입선출 원리를 설명하는 화면](https://joon0447.github.io/android-moonjero/docs/screenshots/answer.png) |
+| ![PDF를 올리고 객관식을 선택한 화면](docs/screenshots/options.png) | ![자료구조 문제에서 큐를 선택한 화면](docs/screenshots/question.png) | ![정답과 선입선출 원리를 설명하는 화면](docs/screenshots/answer.png) |
 
 Pixel 9 Pro 에뮬레이터에서 예시 파일 정보와 문항을 사용해 캡처했습니다.
 
 ## 학습 흐름
 
-![학습 자료 업로드부터 문제 생성과 풀이까지 이어지는 흐름과 저장된 기록으로 복습하는 두 경로](https://joon0447.github.io/android-moonjero/docs/diagrams/learning-flow.svg)
+![학습 자료 업로드부터 문제 생성과 풀이까지 이어지는 흐름과 저장된 기록으로 복습하는 두 경로](docs/diagrams/learning-flow.svg)
 
 | 사용자가 할 수 있는 일 | Android 구현 |
 | --- | --- |
